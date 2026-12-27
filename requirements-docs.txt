@@ -1,2 +1,2 @@
 # Documentation site (SPEC §13).
-mkdocs-material==9.8.2
+mkdocs-material==9.8.3
