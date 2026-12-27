@@ -1,0 +1,216 @@
+{
+  "attachments": [],
+  "chapters": [],
+  "container": {
+    "properties": {
+      "container_type": 17,
+      "date_local": "2026-12-12T18:25:01+00:00",
+      "date_utc": "2026-12-12T18:25:01Z",
+      "duration": 8021000000,
+      "is_providing_timestamps": true,
+      "muxing_application": "libebml v1.4.5 + libmatroska v1.7.1",
+      "segment_uid": "1b7597ab71bb9eedf509763a5cdddd45",
+      "timestamp_scale": 1000000,
+      "writing_application": "mkvmerge v92.0 ('Everglow') 64-bit"
+    },
+    "recognized": true,
+    "supported": true,
+    "type": "Matroska"
+  },
+  "errors": [],
+  "file_name": "fixture.mkv",
+  "global_tags": [
+    {
+      "num_entries": 1
+    }
+  ],
+  "identification_format_version": 20,
+  "track_tags": [
+    {
+      "num_entries": 1,
+      "track_id": 0
+    },
+    {
+      "num_entries": 1,
+      "track_id": 1
+    }
+  ],
+  "tracks": [
+    {
+      "codec": "AVC/H.264/MPEG-4p10",
+      "id": 0,
+      "properties": {
+        "codec_id": "V_MPEG4/ISO/AVC",
+        "codec_private_data": "0164000affe100186764000aacd94426c044000003000400000300c83c48965801000668ebe3cb22c0fdf8f800",
+        "codec_private_length": 45,
+        "color_range": 1,
+        "default_duration": 40000000,
+        "default_track": false,
+        "display_dimensions": "64x64",
+        "display_unit": 0,
+        "enabled_track": true,
+        "forced_track": false,
+        "language": "und",
+        "language_ietf": "und",
+        "minimum_timestamp": 0,
+        "num_index_entries": 1,
+        "number": 1,
+        "packetizer": "mpeg4_p10_video",
+        "pixel_dimensions": "64x64",
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v92.0 ('Everglow') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-12-12 18:25:01",
+        "tag_bps": "3606",
+        "tag_duration": "00:00:08.000000000",
+        "tag_encoder": "Lavc61.19.101 libx264",
+        "tag_number_of_bytes": "3606",
+        "tag_number_of_frames": "200",
+        "uid": 5978481791411975672
+      },
+      "type": "video"
+    },
+    {
+      "codec": "AAC",
+      "id": 1,
+      "properties": {
+        "audio_bits_per_sample": 32,
+        "audio_channels": 1,
+        "audio_sampling_frequency": 48000,
+        "codec_delay": 21333333,
+        "codec_id": "A_AAC",
+        "codec_private_data": "118856e500",
+        "codec_private_length": 5,
+        "default_duration": 21333333,
+        "default_track": false,
+        "enabled_track": true,
+        "forced_track": false,
+        "language": "und",
+        "language_ietf": "und",
+        "minimum_timestamp": 0,
+        "num_index_entries": 0,
+        "number": 2,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v92.0 ('Everglow') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-12-12 18:25:01",
+        "tag_bps": "1533",
+        "tag_duration": "00:00:08.021000000",
+        "tag_encoder": "Lavc61.19.101 aac",
+        "tag_number_of_bytes": "1538",
+        "tag_number_of_frames": "376",
+        "uid": 2509222360133828585
+      },
+      "type": "audio"
+    },
+    {
+      "codec": "SubRip/SRT",
+      "id": 2,
+      "properties": {
+        "codec_id": "S_TEXT/UTF8",
+        "codec_private_length": 0,
+        "default_track": true,
+        "enabled_track": true,
+        "encoding": "UTF-8",
+        "forced_track": false,
+        "language": "eng",
+        "language_ietf": "en",
+        "minimum_timestamp": 1000000000,
+        "num_index_entries": 3,
+        "number": 3,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v92.0 ('Everglow') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-12-12 18:25:01",
+        "tag_bps": "24",
+        "tag_duration": "00:00:05.000000000",
+        "tag_number_of_bytes": "15",
+        "tag_number_of_frames": "3",
+        "text_subtitles": true,
+        "uid": 15809255992928473808
+      },
+      "type": "subtitles"
+    },
+    {
+      "codec": "SubRip/SRT",
+      "id": 3,
+      "properties": {
+        "codec_id": "S_TEXT/UTF8",
+        "codec_private_length": 0,
+        "default_track": true,
+        "enabled_track": true,
+        "encoding": "UTF-8",
+        "forced_track": false,
+        "language": "eng",
+        "language_ietf": "en",
+        "minimum_timestamp": 1000000000,
+        "num_index_entries": 3,
+        "number": 4,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v92.0 ('Everglow') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-12-12 18:25:01",
+        "tag_bps": "24",
+        "tag_duration": "00:00:05.000000000",
+        "tag_number_of_bytes": "15",
+        "tag_number_of_frames": "3",
+        "text_subtitles": true,
+        "track_name": "SDH",
+        "uid": 1709783174562101914
+      },
+      "type": "subtitles"
+    },
+    {
+      "codec": "SubRip/SRT",
+      "id": 4,
+      "properties": {
+        "codec_id": "S_TEXT/UTF8",
+        "codec_private_length": 0,
+        "default_track": true,
+        "enabled_track": true,
+        "encoding": "UTF-8",
+        "forced_track": false,
+        "language": "gre",
+        "language_ietf": "el",
+        "minimum_timestamp": 1000000000,
+        "num_index_entries": 2,
+        "number": 5,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v92.0 ('Everglow') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-12-12 18:25:01",
+        "tag_bps": "48",
+        "tag_duration": "00:00:03.000000000",
+        "tag_number_of_bytes": "18",
+        "tag_number_of_frames": "2",
+        "text_subtitles": true,
+        "uid": 15628713730875304199
+      },
+      "type": "subtitles"
+    },
+    {
+      "codec": "SubRip/SRT",
+      "id": 5,
+      "properties": {
+        "codec_id": "S_TEXT/UTF8",
+        "codec_private_length": 0,
+        "default_track": true,
+        "enabled_track": true,
+        "encoding": "UTF-8",
+        "forced_track": true,
+        "language": "und",
+        "language_ietf": "und",
+        "minimum_timestamp": 1000000000,
+        "num_index_entries": 2,
+        "number": 6,
+        "tag__statistics_tags": "BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES",
+        "tag__statistics_writing_app": "mkvmerge v92.0 ('Everglow') 64-bit",
+        "tag__statistics_writing_date_utc": "2026-12-12 18:25:01",
+        "tag_bps": "48",
+        "tag_duration": "00:00:03.000000000",
+        "tag_number_of_bytes": "18",
+        "tag_number_of_frames": "2",
+        "text_subtitles": true,
+        "track_name": "Ελληνικά",
+        "uid": 16014900065599152481
+      },
+      "type": "subtitles"
+    }
+  ],
+  "warnings": []
+}

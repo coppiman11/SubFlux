@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <title>SubFlux</title>
+  <rect x="3" y="3" width="122" height="122" rx="26" fill="#1c1917" stroke="#35302c" stroke-width="2"/>
+  <path d="M35 26 Q28 22 28 33 V95 Q28 106 38 100 L98 70 Q108 64 98 58Z" fill="#9cb77a"/>
+  <path d="M44 62 L59 77 L83 48" fill="none" stroke="#1c1917" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,307 @@
+{
+ "total_pages": 1,
+ "total_count": 5,
+ "per_page": 60,
+ "page": 1,
+ "data": [
+  {
+   "id": "9001",
+   "type": "subtitle",
+   "attributes": {
+    "subtitle_id": "9001",
+    "language": "el",
+    "download_count": 999,
+    "new_download_count": 3,
+    "hearing_impaired": false,
+    "hd": true,
+    "fps": 23.976,
+    "votes": 0,
+    "ratings": 0.0,
+    "from_trusted": false,
+    "foreign_parts_only": false,
+    "upload_date": "2025-03-02T10:11:12Z",
+    "ai_translated": false,
+    "nb_cd": 1,
+    "slug": "cloud-9001",
+    "machine_translated": 0,
+    "release": "Cloud.2024.1080p.WEB-DL.x264-OTHER",
+    "comments": "",
+    "legacy_subtitle_id": 5009001,
+    "legacy_uploader_id": 77,
+    "uploader": {
+     "uploader_id": 77,
+     "name": "someone",
+     "rank": "bronze member"
+    },
+    "feature_details": {
+     "feature_id": 1234,
+     "feature_type": "Movie",
+     "year": 2024,
+     "title": "Cloud",
+     "movie_name": "2024 - Cloud",
+     "imdb_id": 29276373,
+     "tmdb_id": 1094556
+    },
+    "url": "https://www.opensubtitles.com/el/subtitles/legacy/5009001",
+    "related_links": [],
+    "files": [
+     {
+      "file_id": 90010,
+      "cd_number": 1,
+      "file_name": "Cloud.2024.1080p.WEB-DL.x264-OTHER.srt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "9002",
+   "type": "subtitle",
+   "attributes": {
+    "subtitle_id": "9002",
+    "language": "el",
+    "download_count": 998,
+    "new_download_count": 3,
+    "hearing_impaired": false,
+    "hd": true,
+    "fps": 23.976,
+    "votes": 0,
+    "ratings": 0.0,
+    "from_trusted": false,
+    "foreign_parts_only": false,
+    "upload_date": "2025-03-02T10:11:12Z",
+    "ai_translated": false,
+    "nb_cd": 1,
+    "slug": "cloud-9002",
+    "machine_translated": 0,
+    "release": "Cloud.2024.720p.BluRay.x264-GrpA",
+    "comments": "SubRip από το Blu-ray, διορθώσεις",
+    "legacy_subtitle_id": 5009002,
+    "legacy_uploader_id": 77,
+    "uploader": {
+     "uploader_id": 77,
+     "name": "someone",
+     "rank": "bronze member"
+    },
+    "feature_details": {
+     "feature_id": 1234,
+     "feature_type": "Movie",
+     "year": 2024,
+     "title": "Cloud",
+     "movie_name": "2024 - Cloud",
+     "imdb_id": 29276373,
+     "tmdb_id": 1094556
+    },
+    "url": "https://www.opensubtitles.com/el/subtitles/legacy/5009002",
+    "related_links": [],
+    "files": [
+     {
+      "file_id": 90020,
+      "cd_number": 1,
+      "file_name": "Cloud.2024.720p.BluRay.x264-GrpA.srt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "9003",
+   "type": "subtitle",
+   "attributes": {
+    "subtitle_id": "9003",
+    "language": "el",
+    "download_count": 997,
+    "new_download_count": 3,
+    "hearing_impaired": false,
+    "hd": true,
+    "fps": 23.976,
+    "votes": 0,
+    "ratings": 0.0,
+    "from_trusted": false,
+    "foreign_parts_only": false,
+    "upload_date": "2025-03-02T10:11:12Z",
+    "ai_translated": false,
+    "nb_cd": 1,
+    "slug": "cloud-9003",
+    "machine_translated": 1,
+    "release": "Cloud.2024.1080p.WEB-DL",
+    "comments": "",
+    "legacy_subtitle_id": 5009003,
+    "legacy_uploader_id": 77,
+    "uploader": {
+     "uploader_id": 77,
+     "name": "someone",
+     "rank": "bronze member"
+    },
+    "feature_details": {
+     "feature_id": 1234,
+     "feature_type": "Movie",
+     "year": 2024,
+     "title": "Cloud",
+     "movie_name": "2024 - Cloud",
+     "imdb_id": 29276373,
+     "tmdb_id": 1094556
+    },
+    "url": "https://www.opensubtitles.com/el/subtitles/legacy/5009003",
+    "related_links": [],
+    "files": [
+     {
+      "file_id": 90030,
+      "cd_number": 1,
+      "file_name": "Cloud.2024.1080p.WEB-DL.srt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "9004",
+   "type": "subtitle",
+   "attributes": {
+    "subtitle_id": "9004",
+    "language": "el",
+    "download_count": 996,
+    "new_download_count": 3,
+    "hearing_impaired": false,
+    "hd": true,
+    "fps": 23.976,
+    "votes": 0,
+    "ratings": 0.0,
+    "from_trusted": false,
+    "foreign_parts_only": false,
+    "upload_date": "2025-03-02T10:11:12Z",
+    "ai_translated": true,
+    "nb_cd": 1,
+    "slug": "cloud-9004",
+    "machine_translated": 0,
+    "release": "Cloud.2024.WEBRip",
+    "comments": "",
+    "legacy_subtitle_id": 5009004,
+    "legacy_uploader_id": 77,
+    "uploader": {
+     "uploader_id": 77,
+     "name": "someone",
+     "rank": "bronze member"
+    },
+    "feature_details": {
+     "feature_id": 1234,
+     "feature_type": "Movie",
+     "year": 2024,
+     "title": "Cloud",
+     "movie_name": "2024 - Cloud",
+     "imdb_id": 29276373,
+     "tmdb_id": 1094556
+    },
+    "url": "https://www.opensubtitles.com/el/subtitles/legacy/5009004",
+    "related_links": [],
+    "files": [
+     {
+      "file_id": 90040,
+      "cd_number": 1,
+      "file_name": "Cloud.2024.WEBRip.srt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "9005",
+   "type": "subtitle",
+   "attributes": {
+    "subtitle_id": "9005",
+    "language": "el",
+    "download_count": 995,
+    "new_download_count": 3,
+    "hearing_impaired": false,
+    "hd": true,
+    "fps": 23.976,
+    "votes": 0,
+    "ratings": 0.0,
+    "from_trusted": false,
+    "foreign_parts_only": false,
+    "upload_date": "2025-03-02T10:11:12Z",
+    "ai_translated": false,
+    "nb_cd": 2,
+    "slug": "cloud-9005",
+    "machine_translated": 0,
+    "release": "Cloud.2024.DVDRip.2CD",
+    "comments": "",
+    "legacy_subtitle_id": 5009005,
+    "legacy_uploader_id": 77,
+    "uploader": {
+     "uploader_id": 77,
+     "name": "someone",
+     "rank": "bronze member"
+    },
+    "feature_details": {
+     "feature_id": 1234,
+     "feature_type": "Movie",
+     "year": 2024,
+     "title": "Cloud",
+     "movie_name": "2024 - Cloud",
+     "imdb_id": 29276373,
+     "tmdb_id": 1094556
+    },
+    "url": "https://www.opensubtitles.com/el/subtitles/legacy/5009005",
+    "related_links": [],
+    "files": [
+     {
+      "file_id": 90050,
+      "cd_number": 1,
+      "file_name": "Cloud.2024.DVDRip.2CD.srt"
+     },
+     {
+      "file_id": 90051,
+      "cd_number": 2,
+      "file_name": "Cloud.2024.DVDRip.2CD.srt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "9006",
+   "type": "subtitle",
+   "attributes": {
+    "subtitle_id": "9006",
+    "language": "el",
+    "download_count": 994,
+    "new_download_count": 3,
+    "hearing_impaired": false,
+    "hd": true,
+    "fps": 23.976,
+    "votes": 0,
+    "ratings": 0.0,
+    "from_trusted": false,
+    "foreign_parts_only": false,
+    "upload_date": "2025-03-02T10:11:12Z",
+    "ai_translated": false,
+    "nb_cd": 1,
+    "slug": "cloud-9006",
+    "machine_translated": 0,
+    "release": "Cloud.2024.1080p.BluRay.DDP5.1.x264-GrpB",
+    "comments": "",
+    "legacy_subtitle_id": 5009006,
+    "legacy_uploader_id": 77,
+    "uploader": {
+     "uploader_id": 77,
+     "name": "someone",
+     "rank": "bronze member"
+    },
+    "feature_details": {
+     "feature_id": 1234,
+     "feature_type": "Movie",
+     "year": 2024,
+     "title": "Cloud",
+     "movie_name": "2024 - Cloud",
+     "imdb_id": 29276373,
+     "tmdb_id": 1094556
+    },
+    "url": "https://www.opensubtitles.com/el/subtitles/legacy/5009006",
+    "related_links": [],
+    "files": [
+     {
+      "file_id": 90060,
+      "cd_number": 1,
+      "file_name": "../Cloud GrpB.srt"
+     }
+    ]
+   }
+  }
+ ]
+}

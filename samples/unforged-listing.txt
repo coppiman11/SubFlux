@@ -1,0 +1,35 @@
+# Made-up stand-in for a `ls -1 /unforged` listing (the real one was checked in test lab round 1 and is not kept in the repo).
+# Patterns it covers: dot and space separators, non-ASCII titles, AKA names, apostrophes dropped, years in brackets, no year.
+!!!needs attention
+!!!No Subs
+!!!Ready
+!!!READY Series
+!!!to review
+cross-seed
+Ástin.sem.eftir.er.2025.1080p.WEB-DL.DDP5.1.H.264-GrpA
+Amélie.2001.1080p.BluRay.DTS.x264-GrpB
+Kikis.Delivery.Service.1989.1080p.BluRay.FLAC2.0.x264-GrpC
+Carlitos.Way.1993.1080p.BluRay.DTS.x264-GrpD
+Marama 2025 1080p BluRay DD+5.1 x264-GrpE
+The Seventh Seal 1957 1080p BluRay FLAC1.0 x264-GrpF
+Sterben.AKA.Dying.2024.1080p.BluRay.DD+5.1.x264-GrpG
+Chun.gwong.cha.sit.AKA.Happy.Together.1997.1080p.BluRay.x264-GrpH
+Two.Seasons.Two.Strangers.2025.Hybrid.1080p.BluRay.DDP5.1.x264-GrpB
+Nosferatu.1922.1080p.BluRay.FLAC2.0.x264-GrpI
+The.Cabinet.of.Dr.Caligari.1920.1080p.BluRay.FLAC2.0.x264-GrpJ
+Pretty.Woman.1990.1080p.BluRay.DTS.x264-GrpK
+Spirited.Away.2001.2160p.UHD.BluRay.DTS-HD.MA.5.1.HDR.x265-GrpL
+Mulan.1998.1080p.BluRay.DTS-HD.MA.5.1.x264-GrpM
+Saint.Frances.2019.1080p.WEB-DL.DD5.1.H.264-GrpA
+Love.Among.the.Ruins.1975.1080p.BluRay.FLAC2.0.x264-GrpN
+Nobody.2.2025.1080p.WEB-DL.DDP5.1.Atmos.H.264-GrpO
+The.Taste.of.Tea.2014.1080p.BluRay.x264-GrpP
+Vicky.Cristina.Barcelona.2008.1080p.BluRay.DTS.x264-GrpQ
+Le.Samouraï.1967.1080p.BluRay.FLAC1.0.x264-GrpR
+Ikiru [1952] 1080p BluRay FLAC x264-GrpS
+Playtime.1967.REMASTERED.1080p.BluRay.x264-GrpT
+Days.2020.1080p.BluRay.x264-GrpU
+The.Megalomaniacs.2026.1080p.WEB-DL.DDP5.1.H.264-GrpV
+Blaze.2022.1080p.WEB-DL.DD5.1.H.264-GrpW
+Paris.Texas.1984.1080p.BluRay.FLAC1.0.x264-GrpX
+Ζορμπάς.ο.Έλληνας.1964.1080p.BluRay.x264-GrpY

@@ -1,0 +1,120 @@
+name: Build, test and publish
+
+# Same publishing rules as qbitpull:
+#   push to "test" branch               -> :test only (main and :latest untouched)
+#   push to main, "Run workflow"        -> :latest and a dated tag (e.g. :2026-12-28)
+#   weekly                               -> same, but ONLY if something inside the image
+#                                           changed, or :latest is 30+ days old
+#   pull requests (incl. Dependabot)     -> build and test only, nothing published
+# Nothing is published unless the tests and the docs build pass.
+on:
+  push:
+    branches: [main, test]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "17 4 * * 1"   # every Monday 04:17 UTC, picks up security patches
+  workflow_dispatch:        # the manual "Run workflow" button
+    inputs:
+      only_if_changed:
+        description: "Publish only if something inside the image changed (like the weekly build)"
+        type: boolean
+        default: false
+
+env:
+  # Registry names must be lowercase (the GitHub repo is coppiman11/SubFlux)
+  IMAGE_NAME: coppiman11/subflux
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Build image (fresh base image, no cache)
+        run: docker build --pull --no-cache --target runtime -t subflux:ci .
+
+      - name: Run tests
+        run: |
+          docker build --target test -t subflux:test .
+          docker run --rm subflux:test
+
+      - name: Build docs
+        run: docker build --target docs -t subflux:docs .
+
+      - name: Check the image works
+        run: |
+          docker run --rm --entrypoint sh subflux:ci -c '
+            set -e
+            alass --version
+            mkvmerge --version
+            ffmpeg -version | head -1
+            unar --version
+            rsync --version | head -1
+            ffsubsync --version
+            python -c "import subflux, yaml; print(\"subflux\", subflux.__version__)"
+          '
+
+      - name: Decide which tags to publish
+        id: tags
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            echo "tags=" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.ref }}" = "refs/heads/test" ]; then
+            echo "tags=test" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.ref }}" = "refs/heads/main" ]; then
+            echo "tags=latest $(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+          else
+            echo "tags=" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Compare with the published image
+        id: compare
+        if: steps.tags.outputs.tags != ''
+        continue-on-error: true   # if this step breaks, publish anyway
+        run: |
+          first_tag=$(echo "${{ steps.tags.outputs.tags }}" | cut -d" " -f1)
+          bash .github/scripts/compare-image.sh subflux:ci "${IMAGE_NAME}:${first_tag}"
+
+      - name: Decide whether to publish
+        id: publish
+        if: steps.tags.outputs.tags != ''
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.only_if_changed }}" = "true" ]; then
+            if [ "${{ steps.compare.outputs.changed }}" = "false" ]; then
+              echo "go=false" >> "$GITHUB_OUTPUT"
+              echo "Nothing changed inside the image: not publishing." | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          fi
+          echo "go=true" >> "$GITHUB_OUTPUT"
+
+      - name: Log in to Docker Hub
+        if: steps.publish.outputs.go == 'true'
+        uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      - name: Log in to GitHub Container Registry
+        if: steps.publish.outputs.go == 'true'
+        uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish the exact image that was checked
+        if: steps.publish.outputs.go == 'true'
+        run: |
+          for t in ${{ steps.tags.outputs.tags }}; do
+            for repo in "${IMAGE_NAME}" "ghcr.io/${IMAGE_NAME}"; do
+              docker tag subflux:ci "$repo:$t"
+              docker push "$repo:$t"
+            done
+          done

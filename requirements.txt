@@ -1,0 +1,11 @@
+# Pinned versions. Dependabot proposes updates monthly as pull requests.
+# Packages are added by the chunk that first needs them (BUILD_PLAN.md).
+charset-normalizer==3.5.3
+ffsubsync==0.5.1
+guessit==4.5.5
+pysubs2==1.9.1
+PyYAML==6.0.4
+apprise==2.4.0
+requests==2.34.2
+subliminal==2.8.0
+ua-generator==2.1.6

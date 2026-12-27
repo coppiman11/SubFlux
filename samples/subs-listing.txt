@@ -1,0 +1,35 @@
+# Made-up stand-in for a listing of /mnt/user/subs (the real one was checked in test lab round 2 and is not kept in the repo).
+# Structure as in the real collection: numbered folders (1..38) plus "NEW 1"; .srt and a few .ass; no archives.
+# Patterns it covers: ".ell.srt" suffix, " (1).srt" duplicates, TV episodes mixed in, names that are not release-style,
+# dot and space separators, Greek titles.
+/mnt/user/subs/1/Amelie.2001.1080p.BluRay.DTS.x264-GrpB.srt
+/mnt/user/subs/1/Amelie.2001.720p.BluRay.x264-GrpC.srt
+/mnt/user/subs/2/Carlitos.Way.1993.1080p.BluRay.DTS.x264-GrpD.ell.srt
+/mnt/user/subs/2/Carlitos.Way.1993.1080p.BluRay.DTS.x264-GrpD (1).srt
+/mnt/user/subs/3/The Seventh Seal 1957 1080p BluRay x264-GrpF.srt
+/mnt/user/subs/3/Nosferatu.1922.720p.BluRay.x264-GrpI.srt
+/mnt/user/subs/4/Pretty.Woman.1990.DVDRip.XviD-GrpK.srt
+/mnt/user/subs/4/Pretty.Woman.1990.1080p.BluRay.x264-GrpL.ell.srt
+/mnt/user/subs/5/Spirited.Away.2001.1080p.BluRay.x264-GrpM.srt
+/mnt/user/subs/5/Spirited Away 2001 720p BluRay x264-GrpN.ass
+/mnt/user/subs/6/Mulan.1998.1080p.BluRay.x264-GrpM.srt
+/mnt/user/subs/7/Paris.Texas.1984.1080p.BluRay.x264-GrpX.srt
+/mnt/user/subs/8/Ikiru.1952.1080p.BluRay.x264-GrpS.srt
+/mnt/user/subs/9/Le.Samourai.1967.720p.BluRay.x264-GrpR.ell.srt
+/mnt/user/subs/10/Playtime.1967.1080p.BluRay.x264-GrpT.srt
+/mnt/user/subs/11/Vicky.Christina.Barcelona.2008.720p.BluRay.x264-GrpQ.srt
+/mnt/user/subs/12/Happy.Together.1997.1080p.BluRay.x264-GrpH.srt
+/mnt/user/subs/13/Kikis.Delivery.Service.1989.1080p.BluRay.x264-GrpC.srt
+/mnt/user/subs/14/Some.Show.S01E01.720p.HDTV.x264-GrpA.srt
+/mnt/user/subs/14/Some.Show.S01E02.720p.HDTV.x264-GrpA.srt
+/mnt/user/subs/15/Another Show S02E05 1080p WEB-DL x264-GrpB.ell.srt
+/mnt/user/subs/16/Love.Among.the.Ruins.1975.1080p.BluRay.x264-GrpN.srt
+/mnt/user/subs/17/Days.2020.1080p.BluRay.x264-GrpU.srt
+/mnt/user/subs/18/The.Cabinet.of.Dr.Caligari.1920.720p.BluRay.x264-GrpJ.srt
+/mnt/user/subs/19/Saint.Frances.2019.720p.WEB-DL.x264-GrpA.srt
+/mnt/user/subs/20/Nobody.2.2025.1080p.WEB-DL.H.264-GrpO (1).srt
+/mnt/user/subs/21/Zorba.the.Greek.1964.1080p.BluRay.x264-GrpY.srt
+/mnt/user/subs/22/Sterben.AKA.Dying.2024.1080p.BluRay.x264-GrpG.srt
+/mnt/user/subs/38/The.Taste.of.Tea.2004.720p.BluRay.x264-GrpP.srt
+/mnt/user/subs/NEW 1/Blaze 2022 greek.srt
+/mnt/user/subs/NEW 1/Ο Θίασος (1975).srt

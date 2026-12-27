@@ -1,0 +1,29 @@
+# Dependabot checks monthly for newer versions and opens a pull request for
+# each one. Nothing changes until a pull request is merged.
+version: 2
+updates:
+  - package-ecosystem: pip          # requirements*.txt
+    directory: "/"
+    schedule:
+      interval: monthly
+  - package-ecosystem: docker       # FROM lines in the Dockerfile
+    directory: "/"
+    schedule:
+      interval: monthly
+    ignore:
+      # No Python version jumps (3.12 -> 3.13 ...): those are planned upgrades.
+      - dependency-name: "python"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+  # The workflow names each action by its exact commit (security audit
+  # 2026-12-27), so nothing new runs until a Dependabot pull request is merged.
+  # cooldown: only propose a version once it has been out for 7 days, so a
+  # hijacked release is usually caught and removed before it is offered.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]

@@ -1,0 +1,122 @@
+# Track tags from 10 random MKVs in /mnt/user/unforged (mkvmerge -J), crucible, 2026-12-12.
+# Columns: type, codec, language (legacy), language_ietf, track_name, forced_track
+# Condensed: other-language subtitle tracks are omitted ("+N other"). Video, audio, English, Greek,
+# forced, commentary and zxx tracks are kept as they were. Output for the last 3 files was cut off in the paste.
+#
+# Findings that affect the spec:
+# - Greek subs appear as gre/el in both SubRip and PGS form (Amadeus, Memoirs, Se7en, One False Move).
+# - English subtitle tracks come in several kinds per file: plain, American/British, SDH, Forced (forced_track=true),
+#   Alternate, and COMMENTARY subtitle tracks tagged eng. "Most events" must not pick SDH or commentary tracks.
+# - Commentary subtitle tracks also exist in other languages; a Greek commentary track must not count as full Greek subs.
+# - zxx audio track ("Isolated Score") sits next to normal English audio (Amadeus): silent-film rule must require ALL tracks.
+# - Video tracks are und or eng; irrelevant.
+
+== Scarlet.Street.1945.REPACK.1080p.UHD.BluRay.FLAC1.0.DoVi.HDR10.x265-GrpG
+video	HEVC	und	und		false
+audio	FLAC	eng	en	Unfiltered Mono Mix	false
+audio	FLAC	eng	en	Filtered Mono Mix	false
+audio	AAC	eng	en	Commentary by film historian Imogen Sara Smith	false
+audio	AAC	eng	en	Commentary by film historian David Kalat	false
+subtitles	SubRip/SRT	eng	en-US	American English	false
+subtitles	SubRip/SRT	eng	en-GB	British English	false
+subtitles	SubRip/SRT	eng	en-US	American English / SDH	false
+subtitles	HDMV PGS	spa	es-ES	Castilian / PGS	false
+(+12 other-language SubRip tracks, no Greek)
+
+== The Uprising 2026 1080p UHD BluRay DDP7.1 Atmos DV HDR x265-GrpK
+video	HEVC	und	und		false
+audio	E-AC-3	eng	en	DDP 5.1.2 Atmos	false
+subtitles	SubRip/SRT	eng	en		false
+subtitles	SubRip/SRT	eng	en	SDH	false
+(+9 other-language SubRip tracks, no Greek)
+
+== Nashville.1975.1080p.UHD.BluRay.DD+5.1.DoVi.HDR10.x265-GrpG
+video	HEVC	und	und		false
+audio	E-AC-3	eng	en	5.1 Surround Mix	false
+audio	AAC	eng	en	Commentary by director/producer Robert Altman	false
+subtitles	SubRip/SRT	eng	en-US	American English	false
+subtitles	SubRip/SRT	eng	en-US	American English / SDH	false
+subtitles	SubRip/SRT	eng	en-US	Commentary by director/producer Robert Altman	false
+subtitles	HDMV PGS	fre	fr-FR	Commentary by director/producer Robert Altman / Metropolitan / PGS	false
+(+8 other-language tracks, no Greek)
+
+== One.False.Move.1992.1080p.MA.WEBRip.FLAC2.0.x264-GrpB
+video	AVC	eng	en		false
+audio	FLAC	eng	en	Original Dolby Stereo Mix	false
+audio	AC-3	eng	en	Commentary by director Carl Franklin	false
+audio	AC-3	eng	en	Commentary by filmmaker Shaka King and producer Brandon Harris	false
+subtitles	SubRip/SRT	eng	en	American	false
+subtitles	SubRip/SRT	eng	en	British	false
+subtitles	SubRip/SRT	eng	en	American / SDH	false
+subtitles	SubRip/SRT	eng	en	American / SDH / Alternate	false
+subtitles	SubRip/SRT	gre	el		false
+subtitles	HDMV PGS	gre	el	PGS	false
+subtitles	SubRip/SRT	eng	en	Commentary #1	false
+subtitles	HDMV PGS	dut	nl	Commentary #1 / PGS	false
+(+24 other-language tracks, incl. 5 more "Commentary #1" PGS tracks)
+
+== Ikiru.1952.1080p.UHD.BluRay.FLAC1.0.DoVi.HDR10.x265-GrpG
+video	HEVC	und	und		false
+audio	FLAC	jpn	ja	Japanese	false
+audio	AAC	eng	en	Commentary by film historian and author Stephen Prince	false
+audio	AAC	eng	en	Commentary by film critic Adrian Martin	false
+subtitles	SubRip/SRT	eng	en-US	American English	false
+subtitles	SubRip/SRT	eng	en-GB	British English	false
+subtitles	HDMV PGS	jpn	ja	Japanese / SDH / PGS	false
+(+9 other-language tracks, no Greek)
+
+== Kwaidan.1964.1080p.UHD.BluRay.FLAC1.0.DoVi.HDR10.x265-GrpG
+video	HEVC	und	und		false
+audio	FLAC	jpn	ja	Japanese	false
+audio	AAC	eng	en	Commentary by film scholar Stephen Prince	false
+subtitles	SubRip/SRT	eng	en-US	American English	false
+(+9 other-language tracks, no Greek)
+
+== Amadeus.1984.Hybrid.2160p.UHD.BluRay.DTS-HD.MA.5.1.DV.HDR10P.x265-GrpL
+video	HEVC	und	und		false
+audio	DTS-HD MA	eng	en	Original Dolby Stereo Discrete LCRS Mix	false
+audio	FLAC	eng	en	Original Dolby Stereo Matrixed Mix	false
+audio	FLAC	eng	en	Commentary by director Miloš Forman and writer Peter Shaffer	false
+audio	FLAC	zxx	zxx	Isolated Score	false
+subtitles	SubRip/SRT	eng	en-US		false
+subtitles	SubRip/SRT	eng	en-US	SDH	false
+subtitles	HDMV PGS	eng	en-US	SDH / PGS	false
+subtitles	SubRip/SRT	gre	el		false
+(+~50 other-language tracks)
+
+== Memoirs.of.a.Geisha.2005.1080p.UHD.BluRay.DD+7.1.DoVi.HDR10.x265-GRPM
+video	HEVC	und	und		false
+audio	E-AC-3	eng	en	7.1 Upmix	false
+audio	E-AC-3	eng	en	Original 5.1 Surround Mix	false
+audio	AC-3	eng	en	Commentary by director Rob Marshall and co-producer John DeLuca	false
+audio	AC-3	eng	en	Commentary by costume design Colleen Atwood, production design John Myhre and editor Pietro Scalia	false
+subtitles	SubRip/SRT	eng	en	Forced	true
+subtitles	HDMV PGS	eng	en	Forced / PGS	true
+subtitles	SubRip/SRT	eng	en-US	American	false
+subtitles	HDMV PGS	eng	en-US	American / PGS	false
+subtitles	SubRip/SRT	eng	en-GB	British	false
+subtitles	HDMV PGS	eng	en-GB	British / PGS	false
+subtitles	SubRip/SRT	eng	en-US	American / SDH	false
+subtitles	HDMV PGS	eng	en-US	American / SDH / PGS	false
+subtitles	SubRip/SRT	eng	en-GB	British / SDH	false
+subtitles	HDMV PGS	eng	en-GB	British / SDH / PGS	false
+subtitles	SubRip/SRT	gre	el		false
+subtitles	HDMV PGS	chi	zh-Hant	Commentary by director Rob Marshall and co-producer John DeLuca / Traditional / PGS	false
+(+~60 other-language tracks, incl. 7 more commentary PGS tracks)
+
+== Se7en.1995.Hybrid.2160p.UHD.BluRay.DTS-HD.MA.5.1.DV.HDR10.x265-GrpL   (output cut off)
+video	HEVC	und	und		false
+audio	DTS-HD MA	eng	en	Original DTS Surround Mix	false
+audio	DTS-HD MA	eng	en	5.1 Surround Remix (2024)	false
+audio	DTS-HD MA	eng	en	7.1 Surround Remix (2010)	false
+audio	AC-3	eng	en	Commentary: "The Stars" (...)	false
+audio	AC-3	eng	en	Commentary: "The Story" (...)	false
+audio	AC-3	eng	en	Commentary: "The Picture" (...)	false
+audio	AC-3	eng	en	Commentary: "The Sound" (...)	false
+audio	FLAC	eng	en	Commentary: Select scenes (...)	false
+subtitles	SubRip/SRT	eng	en-US		false
+subtitles	SubRip/SRT	eng	en-US	SDH	false
+subtitles	HDMV PGS	eng	en-US	SDH / PGS	false
+subtitles	SubRip/SRT	gre	el		false
+subtitles	HDMV PGS	gre	el	PGS	false
+(+~45 other-language tracks)

@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>subflux</Name>
+  <Repository>coppiman11/subflux:latest</Repository>
+  <Registry>https://hub.docker.com/r/coppiman11/subflux</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/coppiman11/SubFlux/issues</Support>
+  <Project>https://github.com/coppiman11/SubFlux</Project>
+  <Overview>Finds Greek subtitles for new movies, syncs them to the video, checks the sync, and sorts each movie folder into a status folder, so you only review the results. Searches your own subtitle collection first, then OpenSubtitles.com, Subs4Free and Podnapisi. Dashboard on port 8687.&#xD;
+&#xD;
+Starts in dry run (DRY_RUN=1): it analyses and shows results on the dashboard but moves and writes nothing. Set DRY_RUN to 0 once the results look right.</Overview>
+  <Category>MediaApp:Video Tools:</Category>
+  <WebUI>http://[IP]:[PORT:8687]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/coppiman11/SubFlux/main/unraid/subflux.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/coppiman11/SubFlux/main/icon.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled/>
+  <DonateText/>
+  <DonateLink/>
+  <Requires>Create the share folder /mnt/user/subs/SubFlux before the first start (otherwise Docker creates it as root). A TMDB API key is required.</Requires>
+
+  <!-- Always shown -->
+  <Config Name="Dashboard port" Target="8687" Default="8687" Mode="tcp" Description="Web dashboard." Type="Port" Display="always" Required="true" Mask="false">8687</Config>
+  <Config Name="Media folder" Target="/unforged" Default="/mnt/user/unforged" Mode="rw" Description="Where new movie folders arrive (qbitpull's download folder). SubFlux's !!! status folders live inside it." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/unforged</Config>
+  <Config Name="Subtitle collection" Target="/subs" Default="/mnt/user/subs" Mode="ro" Description="Your Greek subtitle collection, searched recursively. Read-only." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/subs</Config>
+  <Config Name="Saved subtitles" Target="/subs-out" Default="/mnt/user/subs/SubFlux" Mode="rw" Description="The only place SubFlux writes into the collection: approved subtitles. Create this folder before the first start." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/subs/SubFlux</Config>
+  <Config Name="Movies library" Target="/movies" Default="/mnt/user/download/media/Movies" Mode="rw" Description="Where Copy to Movies copies finished movies. Never overwritten." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/download/media/Movies</Config>
+  <Config Name="App data" Target="/config" Default="/mnt/user/appdata/subflux" Mode="rw" Description="Database, logs and temporary files." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/subflux</Config>
+  <Config Name="TMDB API key" Target="TMDB_API_KEY" Default="" Mode="" Description="Required. themoviedb.org, Settings, API: the API Key or the API Read Access Token." Type="Variable" Display="always" Required="true" Mask="true"/>
+  <Config Name="OpenSubtitles.com API key" Target="OPENSUBTITLES_API_KEY" Default="" Mode="" Description="Optional. opensubtitles.com, your profile, API consumers. Without it OpenSubtitles.com isn't searched." Type="Variable" Display="always" Required="false" Mask="true"/>
+  <Config Name="OpenSubtitles.com username" Target="OPENSUBTITLES_USER" Default="" Mode="" Description="Optional. Without username and password: about 5 downloads a day." Type="Variable" Display="always" Required="false" Mask="false"/>
+  <Config Name="OpenSubtitles.com password" Target="OPENSUBTITLES_PASS" Default="" Mode="" Description="Optional." Type="Variable" Display="always" Required="false" Mask="true"/>
+  <Config Name="Notification URLs" Target="NOTIFY_URLS" Default="" Mode="" Description="Optional. Apprise URLs for problem alerts, comma-separated, e.g. ntfy://your-long-random-topic. Empty: problems only show on the dashboard." Type="Variable" Display="always" Required="false" Mask="true"/>
+  <Config Name="Windows path of the media folder" Target="SMB_ROOT" Default="\\crucible\unforged" Mode="" Description="How Windows reaches the media folder over the network. Used by the Review button." Type="Variable" Display="always" Required="false" Mask="false">\\crucible\unforged</Config>
+  <Config Name="Dry run" Target="DRY_RUN" Default="1" Mode="" Description="1 = analyse and show results, move and write nothing. 0 = normal runs." Type="Variable" Display="always" Required="false" Mask="false">1</Config>
+
+  <!-- Show more settings -->
+  <Config Name="Ready folder" Target="READY_DIR" Default="!!!Ready" Mode="" Description="Movies that need nothing more. Changing this later creates a new folder. Rename the existing one on disk yourself first." Type="Variable" Display="advanced" Required="false" Mask="false">!!!Ready</Config>
+  <Config Name="To review folder" Target="REVIEW_DIR" Default="!!!to review" Mode="" Description="Subtitles synced and passed the check, for you to review. Changing this later creates a new folder. Rename the existing one on disk yourself first." Type="Variable" Display="advanced" Required="false" Mask="false">!!!to review</Config>
+  <Config Name="Needs attention folder" Target="ATTENTION_DIR" Default="!!!needs attention" Mode="" Description="Subtitles that failed the check or couldn't be checked. Changing this later creates a new folder. Rename the existing one on disk yourself first." Type="Variable" Display="advanced" Required="false" Mask="false">!!!needs attention</Config>
+  <Config Name="Needs dub folder" Target="DUB_DIR" Default="!!!needs dub" Mode="" Description="Animation with Greek subtitles but no Greek dub. Changing this later creates a new folder. Rename the existing one on disk yourself first." Type="Variable" Display="advanced" Required="false" Mask="false">!!!needs dub</Config>
+  <Config Name="Excluded folders (first start only)" Target="EXCLUDE_DIRS" Default="cross-seed" Mode="" Description="Folders in the media folder to ignore, comma-separated. Used only on the very first start; after that, manage them in the dashboard's Settings." Type="Variable" Display="advanced" Required="false" Mask="false">cross-seed</Config>
+  <Config Name="Schedule" Target="SCHEDULE_CRON" Default="0 3 */2 * *" Mode="" Description="When runs happen, in cron format. Default: every other day at 03:00 (server time zone)." Type="Variable" Display="advanced" Required="false" Mask="false">0 3 */2 * *</Config>
+  <Config Name="Settle minutes" Target="SETTLE_MINUTES" Default="30" Mode="" Description="A download counts as finished only if nothing in it changed for this many minutes." Type="Variable" Display="advanced" Required="false" Mask="false">30</Config>
+  <Config Name="Score threshold" Target="SCORE_THRESHOLD" Default="0.85" Mode="" Description="Sync score needed to pass, 0 to 1." Type="Variable" Display="advanced" Required="false" Mask="false">0.85</Config>
+  <Config Name="Engine tolerance (seconds)" Target="DISAGREE_TOLERANCE_SEC" Default="0.2" Mode="" Description="How far the two sync engines may disagree." Type="Variable" Display="advanced" Required="false" Mask="false">0.2</Config>
+  <Config Name="Subtitles per source" Target="MAX_CANDIDATES_PER_SOURCE" Default="5" Mode="" Description="Most subtitles tried from each source." Type="Variable" Display="advanced" Required="false" Mask="false">5</Config>
+  <Config Name="Subs4Free delay (seconds)" Target="SUBS4FREE_DELAY_SEC" Default="10-30" Mode="" Description="Random pause between Subs4Free requests." Type="Variable" Display="advanced" Required="false" Mask="false">10-30</Config>
+  <Config Name="Retry days" Target="RETRY_DAYS" Default="30" Mode="" Description="Days the Retry button puts a movie off for." Type="Variable" Display="advanced" Required="false" Mask="false">30</Config>
+  <Config Name="History months" Target="HISTORY_MONTHS" Default="6" Mode="" Description="How long event history is kept." Type="Variable" Display="advanced" Required="false" Mask="false">6</Config>
+  <Config Name="Winner prefix" Target="WINNER_PREFIX" Default="WINNER_" Mode="" Description="Prefix for the chosen subtitle's original file." Type="Variable" Display="advanced" Required="false" Mask="false">WINNER_</Config>
+  <Config Name="Extra dashboard addresses" Target="DASHBOARD_HOSTS" Default="" Mode="" Description="Only if you open the dashboard through your own web address (e.g. behind a reverse proxy): that name, comma-separated. IPs, the server name, .local and Tailscale names always work." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User that owns created files (99 = nobody). 0 (root) is refused." Type="Variable" Display="advanced" Required="false" Mask="false">99</Config>
+  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group for created files (100 = users)." Type="Variable" Display="advanced" Required="false" Mask="false">100</Config>
+  <Config Name="UMASK" Target="UMASK" Default="0000" Mode="" Description="0000 keeps files editable and deletable over SMB." Type="Variable" Display="advanced" Required="false" Mask="false">0000</Config>
+</Container>

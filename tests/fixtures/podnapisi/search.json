@@ -1,0 +1,38 @@
+{
+ "page": 1,
+ "all_pages": 1,
+ "data": [
+  {
+   "id": "aBc1",
+   "language": "el",
+   "flags": [],
+   "url": "https://www.podnapisi.net/subtitles/el-cloud-2024/aBc1",
+   "releases": [
+    "Cloud.2024.1080p.WEB-DL.H264-PODGRP"
+   ],
+   "custom_releases": [],
+   "movie": {
+    "type": "movie",
+    "title": "Cloud",
+    "year": 2024,
+    "episode_info": null
+   }
+  },
+  {
+   "id": "xYz2",
+   "language": "el",
+   "flags": [
+    "hearing_impaired"
+   ],
+   "url": "https://www.podnapisi.net/subtitles/el-cloudy-2009/xYz2",
+   "releases": [],
+   "custom_releases": [],
+   "movie": {
+    "type": "movie",
+    "title": "Cloudy with a Chance of Meatballs",
+    "year": 2009,
+    "episode_info": null
+   }
+  }
+ ]
+}
