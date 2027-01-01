@@ -8,4 +8,4 @@ PyYAML==6.0.4
 apprise==2.4.0
 requests==2.34.2
 subliminal==2.8.0
-ua-generator==2.1.6
+ua-generator==2.1.12
